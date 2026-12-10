@@ -27,10 +27,32 @@ print(fruitslist[-3:-1])
 fruit = ["apple", "orange", "watermelon", "peru"]
 print(fruit)  # ["apple","orange","watermelon","peru"]
 
-fruit[0] = "pineapple" # this will change the value based on index
-print(fruit) # ['pineapple', 'orange', 'watermelon', 'peru']
+fruit[0] = "pineapple"  # this will change the value based on index
+print(fruit)  # ['pineapple', 'orange', 'watermelon', 'peru']
 
-#Read the list item using loop 
-studentname=["Shivam","rohan","punit","roshan","santosh"]
+# Read the list item using loop
+studentname = ["Shivam", "rohan", "punit", "roshan", "santosh"]
 for i in studentname:
     print(i)
+
+
+# Example : Check if the item is exist in list or not
+myfruitlist = ["apple", "orange", "banana", "watermelon"]
+
+if "apple" in myfruitlist:
+    print("Yes, apple is present in fruitlist")
+else:
+    print("No, apple is not present in mylist")
+
+# Example : List lenght (counting the number of item in a list)
+
+mylistdetails = ["house", "office", "palace"]
+print(len(mylistdetails))
+
+
+# Example : Add items in list there are two ways , one is append() and second is insert()
+
+items = ["apple", "Banana", "Cherry"]
+items.append("orange")
+print(items)
+items.insert(1, "Orange")
