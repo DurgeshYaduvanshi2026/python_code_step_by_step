@@ -55,4 +55,63 @@ print(len(mylistdetails))
 items = ["apple", "Banana", "Cherry"]
 items.append("orange")
 print(items)
-items.insert(1, "Orange")
+items.insert(1, "Orange")  # Add item somewhere in little middle of list based on index
+items.insert(3, "peru")
+print(items)
+
+# Remove item from the list
+# with the help of pop() we can remove item from the list
+vehiclelist = ["Car", "scooty", "bullet"]
+vehiclelist.pop(0)  # here we should specify index not the value
+print(vehiclelist)  # ['scooty', 'bullet']
+
+
+# Other way to remove item from the list using del
+# del
+studentName = ["Rohan", "Sohan", "Amit"]
+del studentName[0]  # here del command remove single item from the list based on index
+
+print(studentName)  # ['Sohan', 'Amit']
+
+# If you want to remove all the item from the list then use clear function
+vovels = ["a", "e", "i", "o", "u"]
+vovels.clear()
+print(vovels)  # you will get empty list []
+
+
+# Example Copy list of items into some other list
+# 1.List()
+mylist1 = ["lion", "ship", "elephant"]
+mylist2 = list(mylist1)
+print(mylist1)  # ['lion', 'ship', 'elephant']
+print(mylist2)  # ['lion', 'ship', 'elephant']
+
+
+# 2 copy()
+list1 = ["1", "2", "3"]
+list2 = list1.copy()
+print(list1)  # ['1', '2', '3']
+print(list2)  # ['1', '2', '3']
+
+# Example: How to combined and join two list
+# Way 1 using+operator
+
+listdata1 = ["a", "b", "c"]
+listdata2 = [1, 2, 3]
+listdata3 = listdata1 + listdata2
+print(listdata3)  # ['a', 'b', 'c', 1, 2, 3]
+
+
+# Way 2 using looping statement join two list
+data1 = ["p", "q", "r"]
+data2 = [4, 5, 6]
+
+for i in data2:
+    data1.append(i)
+    print(data1)
+
+# Using extend function we can join the two list
+list12 = ["q", "r", "s"]
+lsit13 = [2, 3, 4]
+list12.extend(lsit13)
+print(list12)
