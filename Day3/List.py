@@ -110,7 +110,7 @@ for i in data2:
     data1.append(i)
     print(data1)  # ['p', 'q', 'r', 4, 5, 6]
 
-# Using extend function we can join the two list
+# Way 3 Using extend function we can join the two list
 list12 = ["q", "r", "s"]
 lsit13 = [2, 3, 4]
 list12.extend(lsit13)
