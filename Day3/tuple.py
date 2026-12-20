@@ -50,3 +50,35 @@ if "b" in tuple6:
     print("Yes, b is present in tuple6")
 else:
     print("No, b is not present in tuple")  # Yes, b is present in tuple6
+
+
+# Example 7: Tuple lenght - Counting items in a tuple
+tuplelenght = ("Test", "Break", "demo")
+print(len(tuplelenght))  # 3
+
+# Add item into tuple - not possible because tuple is immutable -cannot change value item
+# tuple8=("1","2","3")
+# tuple8[0] ="9" # TypeError: 'tuple' object does not support item assignment
+# print(tuple8)
+
+
+# Example 9 : Copy tuple
+tuple11 = ("Circle", "Square", "Rectangel")
+tuple22 = tuple11
+print(tuple22) # ('Circle', 'Square', 'Rectangel') 
+
+# Example 10: removing item from tuple - not possible because tuple is immutable 
+# tuple44=("ab","bc","ef")
+# mytuple.remove("ab") # AttributeError: 'tuple' object has no attribute 'remove'
+# #Delete the tuple 
+# del tuple44
+# print(tuple44)
+
+#Example 11: Compare two tuple
+tuple66=("1","2","3")
+tuple77=("1","2","3")
+
+if tuple66==tuple77:
+    print("Tuple are Equal") # Tuple are Equal
+else:
+    print("tuple are not equal")
